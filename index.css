@@ -1,8 +1,67 @@
-.screen{
-   display:none;
+
+.screen{ 
+   text-align: center;
+   padding: 50px; 
+   color: blue;
+   background-color: rgb(255, 255, 162);
 }
 
+#awake{ 
+   padding: 10px;
+   width: 10px;
+   margin: auto; 
+   width: auto; 
+   color: red;
+   background-color: rgb(255, 255, 162);
+   text-align: center; 
+}
+
+#wakeUp {
+   padding: 10px;
+   width: 10px;
+   margin: auto; 
+   width: auto; 
+   color: blue;
+   background-color: rgb(255, 255, 162);
+   text-align: center;
+}
+
+#yes {
+   padding: 10px;
+   width: 10px;
+   margin: auto; 
+   width: auto; 
+   color: red;
+   background-color: rgb(255, 255, 162);
+   text-align: center; 
+}
+
+#no {
+   padding: 10px;
+   width: 10 px;
+   margin: auto; 
+   width: auto; 
+   color:red;
+   background-color: rgb(255, 255, 162);
+   text-align: center;
+}
 
 #home{
-   display:block;
+   padding: 200px;
+   width: 200px;
+   margin: auto; 
+   width: 200px; 
+   color:  rgb(255, 255, 162);;
+   background-color: rgb(17, 17, 125);
+   text-align: center;
+}
+
+#yesResult {
+    padding: 50px;
+   width: 50px;
+   margin: auto; 
+   width: auto; 
+   color: blue;
+   background-color: rgb(255, 255, 162);
+   text-align: center;
 }
