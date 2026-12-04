@@ -136,7 +136,12 @@
    text-align: center;
 }
 
-#end h2:hover {
-  background-color: yellow;
-  font-size: 18px;
-}
+#end {
+    display: inline-block;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  #end:hover {
+   color: red
+  }
