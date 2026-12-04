@@ -136,12 +136,12 @@
    text-align: center;
 }
 
-#end {
-    display: inline-block;
-    cursor: pointer;
-    transition: 0.3s;
+.hover-word:hover span {
+    display: none;
   }
-
-  #end:hover {
+  .hover-word:hover::after {
+    content: "WAKE UP";
+  }
+.hover-word:hover {
    color: red
   }
