@@ -97,4 +97,7 @@ $("#classroom2").click( function(){
 });
 
 
- 
+  document.getElementById("endingText").addEventListener("click", function() {
+    location.reload();
+  });
+  
