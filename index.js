@@ -52,6 +52,7 @@ $("#leaveApartment").click( function(){
 
 });
 
+ HEAD
 $("#eyes").click( function(){
 
     $("#busStop").hide();
