@@ -52,6 +52,10 @@ $("#leaveApartment").click( function(){
 
 });
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 7219ed16ba8546c2ba8faf6dcb9c36a5970c7336
 $("#eyes").click( function(){
 
     $("#busStop").hide();
@@ -96,4 +100,7 @@ $("#classroom2").click( function(){
 });
 
 
- 
+  document.getElementById("endingText").addEventListener("click", function() {
+    location.reload();
+  });
+  
