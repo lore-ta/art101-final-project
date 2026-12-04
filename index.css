@@ -1,4 +1,10 @@
+.screen{
+    display:none;
+}
 
+#home{
+    display:block;
+}
 .screen{ 
    text-align: center;
    padding: 50px; 

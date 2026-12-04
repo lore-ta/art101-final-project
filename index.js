@@ -43,6 +43,57 @@ $("#go").click( function(){
    $("#yesResult").hide();
    $("#getReady").show();
 
+});
+
+$("#leaveApartment").click( function(){
+
+    $("#getReady").hide();
+    $("#busStop").show();
 
 });
+
+$("#eyes").click( function(){
+
+    $("#busStop").hide();
+    $("#bus").show();
+
+});
+
+$("#eyess").click( function(){
+
+    $("#bus").hide();
+    $("#oakes").show();
+});
+
+$("#excuse").click( function(){
+
+    $("#oakes").hide();
+    $("#again").show();
+});
+
+$("#getout").click( function(){
+
+    $("#oakes").hide();
+    $("#again").show();
+});
+
+$("#wait").click( function(){
+
+    $("#again").hide();
+    $("#classroom").show();
+});
+
+$("#leave").click( function(){
+
+    $("#again").hide();
+    $("#classroom").show();
+});
+
+$("#classroom2").click( function(){
+
+    $("#classroom").hide();
+    $("#empty").show();
+});
+
+
  
