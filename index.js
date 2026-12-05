@@ -55,7 +55,7 @@ $("#leaveApartment").click( function(){
 $("#eyes").click( function(){
 
     $("#busStop").hide();
-    $("#oakes").show();
+    $("#bus").show();
 
 });
 
