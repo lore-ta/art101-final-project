@@ -170,33 +170,33 @@ button {
 
 #firstimg {
 
-    width: 600px;
+    width: 400px;
 }
 
 
 
 #secondimg {
-    width: 600px;
+    width: 400px;
 }
 
 #secondimg2 {
-    width: 600px;
+    width: 400px;
 }
 
 #thirdimg {
 
 
-    width: 600px;
+    width: 400px;
 }
 
 #fourthimg {
-    width: 600px;
+    width: 400px;
 }
 
 
 
 #fifthimg {
-    width: 600px;
+    width: 400px;
 }
 
 
@@ -255,10 +255,7 @@ button {
     color: rgb(255, 255, 162);
 }
 
-#home button:hover {
-    background-color: white;
-    color: rgb(17, 17, 125);
-}
+
 
 .screen img {
     max-width: 100%;
