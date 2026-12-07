@@ -310,3 +310,8 @@ button {
     font-size: 35px;
 }
 
+#Email {
+
+  display: block;
+  text-align: left;
+}
