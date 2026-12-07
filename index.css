@@ -255,10 +255,7 @@ button {
     color: rgb(255, 255, 162);
 }
 
-#home button:hover {
-    background-color: white;
-    color: rgb(17, 17, 125);
-}
+
 
 .screen img {
     max-width: 100%;
