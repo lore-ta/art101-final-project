@@ -15,43 +15,6 @@
     background-color: rgb(255, 255, 162);
 }
 
-#awake {
-    padding: 10px;
-    margin: auto;
-    width: auto;
-    color: black;
-    background-color: rgb(255, 255, 162);
-    text-align: center;
-}
-
-
-
-#wakeUp {
-    padding: 10px;
-    margin: auto;
-    width: auto;
-    color: blue;
-    background-color: rgb(255, 255, 162);
-    text-align: center;
-}
-
-#yes {
-    padding: 10px;
-    margin: auto;
-    width: auto;
-    color: black;
-    background-color: rgb(255, 255, 162);
-    text-align: center;
-}
-
-#no {
-    padding: 10px;
-    margin: auto;
-    width: auto;
-    color: black;
-    background-color: rgb(255, 255, 162);
-    text-align: center;
-}
 
 #home {
     padding: 200px;
@@ -61,75 +24,6 @@
     background-color: rgb(17, 17, 125);
     text-align: center;
 }
-
-#yesResult {
-
-    padding: 50px;
-    margin: auto;
-    width: auto;
-    color: blue;
-    background-color: rgb(255, 255, 162);
-    text-align: center;
-}
-
-
-#go {
-    padding: 10px;
-    margin: auto;
-    width: auto;
-    color: black;
-    background-color: rgb(255, 255, 162);
-    text-align: center;
-}
-
-#fine {
-    padding: 10px;
-    margin: auto;
-    width: auto;
-    color: black;
-    background-color: rgb(255, 255, 162);
-    text-align: center;
-}
-
-#leaveApartment {
-    padding: 10px;
-    margin: auto;
-    width: auto;
-    color: black;
-    background-color: rgb(255, 255, 162);
-    text-align: center;
-}
-
-#eyes {
-    padding: 10px;
-    margin: auto;
-    width: auto;
-    color: black;
-    background-color: rgb(255, 255, 162);
-    text-align: center;
-}
-
-#excuse {
-    padding: 10px;
-    margin: auto;
-    width: auto;
-    color: black;
-    background-color: rgb(255, 255, 162);
-    text-align: center;
-}
-
-#getout {
-
-
-    padding: 10px;
-    margin: auto;
-    width: auto;
-    color: black;
-    background-color: rgb(255, 255, 162);
-    text-align: center;
-}
-
-
 
 button {
     padding: 10px;
@@ -170,33 +64,33 @@ button {
 
 #firstimg {
 
-    width: 400px;
+    width: 600px;
 }
 
 
 
 #secondimg {
-    width: 400px;
+    width: 600px;
 }
 
 #secondimg2 {
-    width: 400px;
+    width: 600px;
 }
 
 #thirdimg {
 
 
-    width: 400px;
+    width: 600px;
 }
 
 #fourthimg {
-    width: 400px;
+    width: 600px;
 }
 
 
 
 #fifthimg {
-    width: 400px;
+    width: 600px;
 }
 
 
@@ -255,7 +149,10 @@ button {
     color: rgb(255, 255, 162);
 }
 
-
+#home button:hover {
+    background-color: white;
+    color: rgb(17, 17, 125);
+}
 
 .screen img {
     max-width: 100%;
