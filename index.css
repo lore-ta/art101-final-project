@@ -93,6 +93,53 @@ button {
     width: 600px;
 }
 
+#sixthimg {
+    width: 600px;
+}
+
+#seventhing{
+    width: 600px;
+}
+
+#eighthimg{
+    width: 600px;
+}
+
+#ninthimg{
+    width: 600px;
+}
+
+#tenthimg{
+    width: 600px;
+}
+
+#eleventhimg{
+    width: 600px;
+}
+
+#twelfthimg{
+    width: 600px;
+}
+
+#thirteenthimg{
+    width: 600px;
+}
+
+#fourteenthimg{
+    width: 600px;
+}
+
+#fifteenthimg{
+    width: 600px;
+}
+
+#sixteenthimg{
+    width: 600px;
+}
+
+#gallery{
+    display:flex; 
+}
 
 .screen img {
     max-width: 100%;
