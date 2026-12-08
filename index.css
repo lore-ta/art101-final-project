@@ -84,13 +84,13 @@ button {
 }
 
 #fourthimg {
-    width: 600px;
+    width: 400px;
 }
 
 
 
 #fifthimg {
-    width: 600px;
+    width: 400px;
 }
 
 #sixthimg {
@@ -98,11 +98,11 @@ button {
 }
 
 #seventhing{
-    width: 600px;
+    width: 400px;
 }
 
 #eighthimg{
-    width: 600px;
+    width: 400px;
 }
 
 #ninthimg{
@@ -110,15 +110,15 @@ button {
 }
 
 #tenthimg{
-    width: 600px;
+    width: 400px;
 }
 
 #eleventhimg{
-    width: 600px;
+    width: 400px;
 }
 
 #twelfthimg{
-    width: 600px;
+    width: 400px;
 }
 
 #thirteenthimg{
@@ -126,7 +126,7 @@ button {
 }
 
 #fourteenthimg{
-    width: 600px;
+    width: 400px;
 }
 
 #fifteenthimg{
@@ -138,7 +138,9 @@ button {
 }
 
 #gallery{
-    display:flex; 
+    display: block;
+    margin: 0 auto;
+    object-fit: contain;
 }
 
 .screen img {
